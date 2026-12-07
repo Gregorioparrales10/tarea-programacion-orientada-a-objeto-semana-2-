@@ -1,6 +1,6 @@
 # tarea-programacion-orientada-a-objeto-semana-2-
 
-# Programa de Automóviles en Python
+## Programa de Automóviles en Python
 
 ## Descripción
 Este proyecto consiste en desarrollar un programa básico en Python utilizando la programación orientada a objetos (POO), representando un automóvil como un objeto del mundo real.
